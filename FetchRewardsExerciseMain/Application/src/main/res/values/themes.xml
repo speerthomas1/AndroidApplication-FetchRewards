@@ -1,4 +1,4 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
+<resources>
     <!-- Base application theme. -->
     <style name="Theme.FetchRewardsCodingExercise" parent="Theme.MaterialComponents.NoActionBar">
         <!-- Primary brand color. -->
@@ -9,8 +9,8 @@
         <item name="colorSecondary">#CF9307</item>
         <item name="colorSecondaryVariant">#FDD835</item>
         <item name="colorOnSecondary">@color/black</item>
-        <!-- Status bar color. -->
-        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- The status bar is transparent: MainActivity draws edge-to-edge, which
+             Android 15+ enforces and which makes android:statusBarColor a no-op. -->
         <!-- Customize your theme here. -->
 
         <item name="android:colorBackground">@color/white</item>
