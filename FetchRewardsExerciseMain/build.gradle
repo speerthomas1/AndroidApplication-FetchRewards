@@ -3,7 +3,6 @@ buildscript {
     ext {
         agp_version = "9.5.3"
         kotlin_version = "2.4.21"
-        nav_version = "2.10.2"
     }
     repositories {
         google()
@@ -15,7 +14,10 @@ buildscript {
         // kotlin-android plugin is no longer applied. This entry pins the Kotlin version
         // that AGP uses and provides the kotlin-parcelize plugin.
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
-        classpath "androidx.navigation:navigation-safe-args-gradle-plugin:$nav_version"
+        // Kotlin compiler plugins. They are released with Kotlin, so they share its version:
+        // the Compose compiler, and kotlinx.serialization for the Navigation 3 route keys.
+        classpath "org.jetbrains.kotlin.plugin.compose:org.jetbrains.kotlin.plugin.compose.gradle.plugin:$kotlin_version"
+        classpath "org.jetbrains.kotlin:kotlin-serialization:$kotlin_version"
 
         // NOTE: Do not place your application dependencies here; they belong
         // in the individual module build.gradle files

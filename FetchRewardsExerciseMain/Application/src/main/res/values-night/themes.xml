@@ -1,0 +1,4 @@
+<resources>
+    <!-- Dark window background while the app starts in dark mode. See values/themes.xml. -->
+    <style name="Theme.FetchRewardsCodingExercise" parent="android:Theme.Material.NoActionBar" />
+</resources>
