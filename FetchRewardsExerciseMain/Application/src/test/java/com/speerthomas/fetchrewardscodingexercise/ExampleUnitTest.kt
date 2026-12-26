@@ -1,4 +1,4 @@
-package com.hoonstudio.fetchrewardscodingexercise
+package com.speerthomas.fetchrewardscodingexercise
 
 import org.junit.Test
 

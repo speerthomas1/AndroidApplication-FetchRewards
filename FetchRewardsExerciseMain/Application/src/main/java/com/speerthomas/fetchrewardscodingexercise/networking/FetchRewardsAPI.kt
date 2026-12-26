@@ -1,7 +1,7 @@
 package com.speerthomas.fetchrewardscodingexercise.networking
 
-import com.hoonstudio.fetchrewardscodingexercise.Constants
-import com.hoonstudio.fetchrewardscodingexercise.model.FetchRewardsItem
+import com.speerthomas.fetchrewardscodingexercise.Constants
+import com.speerthomas.fetchrewardscodingexercise.model.FetchRewardsItem
 import okhttp3.OkHttpClient
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
@@ -15,7 +15,7 @@ interface FetchRewardsApi {
     companion object {
         operator fun invoke(
 
-        ): FetchRewardsAPI{
+        ): FetchRewardsApi{
 
             val okHttpClient = OkHttpClient.Builder().build()
 
@@ -25,7 +25,7 @@ interface FetchRewardsApi {
                 .baseUrl(Constants.FETCH_REWARDS_BASE_URL)
                 .addConverterFactory(GsonConverterFactory.create())
                 .build()
-                .create(FetchRewardsAPI::class.java)
+                .create(FetchRewardsApi::class.java)
 
         }
     }
