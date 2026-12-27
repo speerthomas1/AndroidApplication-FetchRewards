@@ -1,6 +1,6 @@
 name: Android build
 
-# Builds the debug APK and runs the unit tests on every push,
+# Builds the debug APK, runs the unit tests and saves the APK on every push,
 # so a broken build shows up without opening Android Studio.
 on:
   push:
@@ -25,3 +25,12 @@ jobs:
 
       - name: Build debug APK and run unit tests
         run: ./gradlew --no-daemon assembleDebug testDebugUnitTest
+
+      # Uploaded as-is rather than zipped, so the APK can be downloaded from the
+      # run's summary page and installed straight on a phone.
+      - name: Save the debug APK
+        uses: actions/upload-artifact@v7
+        with:
+          path: FetchRewardsExerciseMain/Application/build/outputs/apk/debug/Application-debug.apk
+          archive: false
+          if-no-files-found: error
