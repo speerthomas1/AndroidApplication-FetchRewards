@@ -1,4 +1,9 @@
 <resources>
     <string name="app_name">FetchRewardsCodingExercise</string>
     <string name="fetch_rewards">Fetch Rewards</string>
+    <string name="logo_description">Fetch Rewards logo</string>
+    <string name="navigate_back">Back</string>
+    <string name="list_id_label">List ID: %1$s</string>
+    <string name="name_label">Name: %1$s</string>
+    <string name="item_clicked">ID: %1$s Clicked</string>
 </resources>

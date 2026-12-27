@@ -10,7 +10,7 @@ Displays list of items from the data to the user based on the following requirem
 3. Filter out any items where "name" is blank or null.
 4. The final result should be displayed to the user in an easy-to-read list
 
-The Application has been developed with the Kotlin programming language using Model-View-ViewModel architecture as well as the following libraries: ViewModel, Retrofit, Navigation Component, and LiveData.
+The Application has been developed with the Kotlin programming language using Model-View-ViewModel architecture as well as the following libraries: Jetpack Compose, Material 3, Navigation 3, ViewModel, LiveData, and Retrofit.
 
 The project is buildable on the latest (non-pre release) tools and supporting the current release mobile Operating System.
 

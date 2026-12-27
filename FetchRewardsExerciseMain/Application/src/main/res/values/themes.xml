@@ -1,23 +1,5 @@
 <resources>
-    <!-- Base application theme. -->
-    <style name="Theme.FetchRewardsCodingExercise" parent="Theme.MaterialComponents.NoActionBar">
-        <!-- Primary brand color. -->
-        <item name="colorPrimary">#D8D6D6</item>
-        <item name="colorPrimaryVariant">#C1BDCC</item>
-        <item name="colorOnPrimary">@color/black</item>
-        <!-- Secondary brand color. -->
-        <item name="colorSecondary">#CF9307</item>
-        <item name="colorSecondaryVariant">#FDD835</item>
-        <item name="colorOnSecondary">@color/black</item>
-        <!-- The status bar is transparent: MainActivity draws edge-to-edge, which
-             Android 15+ enforces and which makes android:statusBarColor a no-op. -->
-        <!-- Customize your theme here. -->
-
-        <item name="android:colorBackground">@color/white</item>
-
-        <item name="colorSurface">?attr/colorSecondary</item>
-
-        <item name="android:textColor">@color/white</item>
-        <item name="colorAccent">?attr/colorPrimaryVariant</item>
-    </style>
+    <!-- Only styles the window until the first frame is drawn. The UI itself is built with
+         Jetpack Compose and themed with Material 3 in ui/theme/Theme.kt. -->
+    <style name="Theme.FetchRewardsCodingExercise" parent="android:Theme.Material.Light.NoActionBar" />
 </resources>
