@@ -14,3 +14,8 @@ The Application has been developed with the Kotlin programming language using Mo
 
 The project is buildable on the latest (non-pre release) tools and supporting the current release mobile Operating System.
 
+Tooling (last updated December 2026):
+- Android Gradle Plugin 9.5.3 with Gradle 9.6.1 and Kotlin 2.4.21
+- Compiles against Android 17 QPR1 (API level 37.1) and targets Android 17 (API level 37); minimum supported version is Android 8.0 (API level 26)
+- Requires JDK 17 or newer to build
+
